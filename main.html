@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce</title> 
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Minha Loja Digital</h1>
+    </header>
+   
+    <main>
+        <article class="produto">
+            <h2>Tênis Tech Senai</h2>
+
+            <p>Preço original: R$ <span id="preco-base">200</span></p>
+            <p>Desconto de 10% aplicado</p>
+            <p>Frete: R$ 23,00</p>
+
+
+        <img
+        src="https://secure-static.vans.com.br/medias/sys_master/vans/vans/h5b/h00/h00/h00/12859397505054/Midres-Vans-V1002002760001-01.jpg?w=1920&q=100"
+        alt="Tênis Vans"
+        class="img-produto"
+    >
+
+            <hr>
+
+            <!-- VALORES ABAIXO DA LINHA -->
+            <h3>Preço com desconto: R$ <span id="preco-desconto">0</span></h3>
+            <h3>Total: R$ <span id="preco-final">0</span></h3>
+        </article>
+    </main>
+
+    <script>
+        const precoBase = 200;
+        const desconto = 0.10;
+        const frete = 23;
+
+        const valorDesconto = precoBase * desconto;
+        const precoDesconto = precoBase - valorDesconto;
+        const precoFinal = precoDesconto + frete;
+
+        // Exibindo no HTML
+        document.getElementById('preco-desconto').innerText = precoDesconto.toFixed(2);
+        document.getElementById('preco-final').innerText = precoFinal.toFixed(2);
+    </script>
+</body>
+</html>
